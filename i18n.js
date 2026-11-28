@@ -64,7 +64,7 @@ const LANGS = {
     downloadTitle: "Put your windows in order", downloadSub: "Start with the free build, or buy Pro for the full licensed experience.",
     downloadFree: "Get the free version", downloadSoon: "Free download coming soon", downloadTrial: "Download 30-day trial", downloadPro: "Buy Aligno Pro",
     downloadNote: "Requires macOS 12 or later · Apple silicon and Intel supported",
-    footerTagline: "Lightweight window management for macOS", footerRecover: "Recover a license",
+    footerTagline: "Lightweight window management for macOS", footerRecover: "Recover a license", footerRelease: "Download page",
     footerRights: "© 2026 Aligno Team. All rights reserved.",
     layoutTl: "Top left", layoutT: "Top half", layoutTr: "Top right", layoutL: "Left half", layoutC: "Center", layoutR: "Right half", layoutBl: "Bottom left", layoutB: "Bottom half", layoutBr: "Bottom right",
     extraThirds: "Thirds", extraMaximize: "Maximize", extraRestore: "Restore"
@@ -124,7 +124,7 @@ const LANGS = {
     downloadTitle: "现在就把窗口摆整齐", downloadSub: "下载免费版开始使用，或购买 Pro 解锁完整授权。",
     downloadFree: "获取免费版", downloadSoon: "免费版下载即将开放", downloadTrial: "下载 30 天试用版", downloadPro: "购买 Aligno Pro",
     downloadNote: "需要 macOS 12 或更新版本 · 支持 Apple 芯片与 Intel",
-    footerTagline: "轻量的 macOS 窗口管理工具", footerRecover: "找回授权",
+    footerTagline: "轻量的 macOS 窗口管理工具", footerRecover: "找回授权", footerRelease: "发行网站",
     footerRights: "© 2026 Aligno Team. 保留所有权利。",
     layoutTl: "左上角", layoutT: "上半屏", layoutTr: "右上角", layoutL: "左半屏", layoutC: "居中", layoutR: "右半屏", layoutBl: "左下角", layoutB: "下半屏", layoutBr: "右下角",
     extraThirds: "三分屏", extraMaximize: "最大化", extraRestore: "还原"
@@ -184,7 +184,7 @@ const LANGS = {
     downloadTitle: "Fenster endlich sortiert", downloadSub: "Mit der kostenlosen Version starten oder Pro mit voller Lizenz nutzen.",
     downloadFree: "Kostenlose Version holen", downloadSoon: "Kostenloser Download folgt in Kürze", downloadTrial: "30-Tage-Test herunterladen", downloadPro: "Aligno Pro kaufen",
     downloadNote: "Erfordert macOS 12 oder neuer · Apple Silicon und Intel",
-    footerTagline: "Schlanke Fensterverwaltung für macOS", footerRecover: "Lizenz wiederherstellen",
+    footerTagline: "Schlanke Fensterverwaltung für macOS", footerRecover: "Lizenz wiederherstellen", footerRelease: "Download-Seite",
     footerRights: "© 2026 Aligno Team. Alle Rechte vorbehalten.",
     layoutTl: "Oben links", layoutT: "Obere Hälfte", layoutTr: "Oben rechts", layoutL: "Linke Hälfte", layoutC: "Mitte", layoutR: "Rechte Hälfte", layoutBl: "Unten links", layoutB: "Untere Hälfte", layoutBr: "Unten rechts",
     extraThirds: "Drittel", extraMaximize: "Maximieren", extraRestore: "Wiederherstellen"
@@ -244,7 +244,7 @@ const LANGS = {
     downloadTitle: "Remettez vos fenêtres en ordre", downloadSub: "Commencez avec la version gratuite, ou achetez Pro pour la licence complète.",
     downloadFree: "Obtenir la version gratuite", downloadSoon: "Téléchargement gratuit bientôt disponible", downloadTrial: "Télécharger l'essai de 30 jours", downloadPro: "Acheter Aligno Pro",
     downloadNote: "Nécessite macOS 12 ou plus récent · Apple Silicon et Intel pris en charge",
-    footerTagline: "Gestion de fenêtres légère pour macOS", footerRecover: "Retrouver une licence",
+    footerTagline: "Gestion de fenêtres légère pour macOS", footerRecover: "Retrouver une licence", footerRelease: "Page de téléchargement",
     footerRights: "© 2026 Aligno Team. Tous droits réservés.",
     layoutTl: "En haut à gauche", layoutT: "Moitié haute", layoutTr: "En haut à droite", layoutL: "Moitié gauche", layoutC: "Centre", layoutR: "Moitié droite", layoutBl: "En bas à gauche", layoutB: "Moitié basse", layoutBr: "En bas à droite",
     extraThirds: "Tiers", extraMaximize: "Agrandir", extraRestore: "Restaurer"
@@ -304,7 +304,7 @@ const LANGS = {
     downloadTitle: "Pon tus ventanas en orden", downloadSub: "Empieza con la versión gratuita o compra Pro para disfrutar de la licencia completa.",
     downloadFree: "Conseguir la versión gratuita", downloadSoon: "Descarga gratuita próximamente", downloadTrial: "Descargar prueba de 30 días", downloadPro: "Comprar Aligno Pro",
     downloadNote: "Requiere macOS 12 o posterior · Compatible con Apple Silicon e Intel",
-    footerTagline: "Gestor de ventanas ligero para macOS", footerRecover: "Recuperar una licencia",
+    footerTagline: "Gestor de ventanas ligero para macOS", footerRecover: "Recuperar una licencia", footerRelease: "Página de descarga",
     footerRights: "© 2026 Aligno Team. Todos los derechos reservados.",
     layoutTl: "Arriba a la izquierda", layoutT: "Mitad superior", layoutTr: "Arriba a la derecha", layoutL: "Mitad izquierda", layoutC: "Centro", layoutR: "Mitad derecha", layoutBl: "Abajo a la izquierda", layoutB: "Mitad inferior", layoutBr: "Abajo a la derecha",
     extraThirds: "Tercios", extraMaximize: "Maximizar", extraRestore: "Restaurar"
@@ -364,7 +364,7 @@ const LANGS = {
     downloadTitle: "ウィンドウを整えよう", downloadSub: "無料版で始めるか、Pro で完全なライセンスを入手。",
     downloadFree: "無料版を入手", downloadSoon: "無料ダウンロードは近日公開", downloadTrial: "30 日間トライアルをダウンロード", downloadPro: "Aligno Pro を購入",
     downloadNote: "macOS 12 以降が必要 · Apple シリコンと Intel に対応",
-    footerTagline: "macOS 用の軽量ウィンドウマネージャー", footerRecover: "ライセンスを探す",
+    footerTagline: "macOS 用の軽量ウィンドウマネージャー", footerRecover: "ライセンスを探す", footerRelease: "ダウンロードページ",
     footerRights: "© 2026 Aligno Team. All rights reserved.",
     layoutTl: "左上", layoutT: "上半分", layoutTr: "右上", layoutL: "左半分", layoutC: "中央", layoutR: "右半分", layoutBl: "左下", layoutB: "下半分", layoutBr: "右下",
     extraThirds: "3 分割", extraMaximize: "最大化", extraRestore: "元に戻す"
@@ -424,7 +424,7 @@ const LANGS = {
     downloadTitle: "Наведите порядок в окнах", downloadSub: "Начните с бесплатной версии или купите Pro для полной лицензии.",
     downloadFree: "Скачать бесплатную версию", downloadSoon: "Бесплатная загрузка скоро появится", downloadTrial: "Скачать пробную версию на 30 дней", downloadPro: "Купить Aligno Pro",
     downloadNote: "Требуется macOS 12 или новее · Apple Silicon и Intel",
-    footerTagline: "Лёгкий менеджер окон для macOS", footerRecover: "Восстановить лицензию",
+    footerTagline: "Лёгкий менеджер окон для macOS", footerRecover: "Восстановить лицензию", footerRelease: "Страница загрузки",
     footerRights: "© 2026 Aligno Team. Все права защищены.",
     layoutTl: "Верхний левый", layoutT: "Верхняя половина", layoutTr: "Верхний правый", layoutL: "Левая половина", layoutC: "Центр", layoutR: "Правая половина", layoutBl: "Нижний левый", layoutB: "Нижняя половина", layoutBr: "Нижний правый",
     extraThirds: "Трети", extraMaximize: "Развернуть", extraRestore: "Восстановить"
