@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aligno — 让每个窗口，各就其位</title>
+  <meta name="description" content="Aligno 是一款轻量的 macOS 窗口管理工具：拖到边缘即可吸附，快捷键即可分屏，支持多显示器与 7 种语言。">
+  <meta name="theme-color" content="#2f6bdf">
+  <link rel="icon" type="image/svg+xml" href="assets/aligno-icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-magnet" viewBox="0 0 24 24"><path d="M6 4v8a6 6 0 0 0 12 0V4h-4v8a2 2 0 0 1-4 0V4H6Z"/><path d="M6 8h4M14 8h4"/></symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M6.5 9.5h.01M10 9.5h.01M13.5 9.5h.01M17 9.5h.01M6.5 13h.01M17.5 13h.01M9 16h6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M12 3v18M3 12h18"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 6.5 12 6.5 21.5 12 21.5 12 18 17.5 12 17.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="2.7"/></symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></symbol>
+    <symbol id="i-menubar" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M2.5 9h19"/><path d="M6 6.75h.01M9 6.75h.01"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main" data-i18n="skipLink">跳到主要内容</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Aligno">
+        <span class="brand-mark"><img src="assets/aligno-icon.svg" alt=""></span>
+        <span class="brand-word">Aligno</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#features" data-i18n="navFeatures">功能</a>
+        <a href="#shortcuts" data-i18n="navShortcuts">快捷键</a>
+        <a href="#editions" data-i18n="navEditions">版本</a>
+        <a href="#faq" data-i18n="navFAQ">常见问题</a>
+      </nav>
+      <div class="header-actions">
+        <label class="lang-picker">
+          <svg class="lang-icon" aria-hidden="true"><use href="#i-globe"></use></svg>
+          <select id="lang-switch" aria-label="Language"></select>
+        </label>
+        <a class="btn btn-sm btn-primary header-cta" href="#download" data-i18n="navGet">获取 Aligno</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">macOS 12+ · 原生 Swift · 7 种语言</span></div>
+          <h1>
+            <span data-i18n="heroTitleA">让每个窗口，</span>
+            <span class="accent" data-i18n="heroTitleB">各就其位。</span>
+          </h1>
+          <p class="hero-sub" data-i18n="heroSub">Aligno 是一款轻量的 macOS 窗口管理工具。拖到边缘即可吸附，按下快捷键即可分屏。没有多余界面，只在你需要时出现。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download"><span data-i18n="heroPrimary">获取 Aligno</span><svg class="btn-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a class="btn btn-ghost" href="#demo" data-i18n="heroSecondary">看看它如何工作</a>
+          </div>
+          <p class="hero-note" data-i18n="heroNote">免费版即可使用全部布局 · Pro 提供 30 天试用 · 一次购买最多 3 台 Mac</p>
+        </div>
+
+        <div class="hero-visual" id="demo">
+          <div class="demo-shell">
+            <div class="demo-titlebar">
+              <div class="lights"><i></i><i></i><i></i></div>
+              <span data-i18n="demoWindowTitle">桌面 · Aligno 演示</span>
+              <span class="demo-badge">⌃⌥</span>
+            </div>
+            <div class="demo-screen" id="demo-screen">
+              <div class="ghost ghost-a" aria-hidden="true"></div>
+              <div class="ghost ghost-b" aria-hidden="true"></div>
+              <div class="demo-pane" id="demo-pane">
+                <div class="pane-head"><i></i><i></i><i></i></div>
+                <span class="pane-label" data-i18n="demoPaneLabel">窗口落位</span>
+              </div>
+              <div class="demo-hint" id="demo-hint" data-i18n="demoHint">试试点选一种布局</div>
+            </div>
+            <div class="demo-controls">
+              <div class="layout-grid" id="layout-grid" aria-label="布局选择"></div>
+              <div class="layout-extras" id="layout-extras"></div>
+              <div class="demo-caption">
+                <kbd id="demo-keys">⌃⌥←</kbd>
+                <span id="demo-desc">左半屏</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container trust-row">
+        <span data-i18n="trust1">只在菜单栏，不占 Dock</span>
+        <span data-i18n="trust2">纯本地运行，不上传窗口内容</span>
+        <span data-i18n="trust3">兼容 Intel 与 Apple 芯片</span>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="featuresKicker">核心功能</span>
+          <h2 data-i18n="featuresTitle">把复杂的排布，变成一次拖动</h2>
+          <p data-i18n="featuresSub">Aligno 只做窗口排布这一件事，并把它做到顺手。</p>
+        </div>
+        <div class="feature-grid" id="feature-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="shortcuts">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="shortcutsKicker">键盘优先</span>
+          <h2 data-i18n="shortcutsTitle">手不离键盘，窗口各就各位</h2>
+          <p data-i18n="shortcutsSub">按住 ⌃ Control + ⌥ Option，再按方向键或字母键。所有快捷键都可在设置中关闭。</p>
+        </div>
+        <div class="shortcut-groups" id="shortcut-groups"></div>
+        <p class="section-footnote" data-i18n="shortcutsFootnote">菜单栏里还有完整的布局列表、忽略应用、偏好设置与帮助。</p>
+      </div>
+    </section>
+
+    <section class="section" id="editions">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="editionsKicker">两个版本</span>
+          <h2 data-i18n="editionsTitle">从免费开始，需要时再升级</h2>
+          <p data-i18n="editionsSub">窗口排布功能在免费版中完整可用；Pro 增加授权系统与会员权益。</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan">
+            <div class="plan-top">
+              <h3 data-i18n="freeName">Aligno 免费版</h3>
+              <span class="plan-price" data-i18n="freePrice">免费</span>
+            </div>
+            <p class="plan-desc" data-i18n="freeDesc">完整的窗口排布能力，无使用门槛。</p>
+            <ul class="plan-list" id="free-list"></ul>
+            <a class="btn btn-outline plan-btn" id="free-cta" href="#download"><span data-i18n="freeCTA">获取免费版</span></a>
+            <p class="plan-note" data-i18n="freeNote">macOS 12+ · 通用二进制</p>
+          </article>
+          <article class="plan plan-pro">
+            <span class="plan-badge" data-i18n="proBadge">推荐</span>
+            <div class="plan-top">
+              <h3>Aligno Pro</h3>
+              <span class="plan-price">$9.99</span>
+            </div>
+            <p class="plan-desc" data-i18n="proDesc">一次购买永久使用，最多 3 台 Mac。</p>
+            <ul class="plan-list" id="pro-list"></ul>
+            <a class="btn btn-white plan-btn" id="pro-cta" href="https://www.zhengban.app/apps/aligno/" target="_blank" rel="noopener"><span data-i18n="proCTA">购买 Pro</span><svg class="btn-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <p class="plan-note" data-i18n="proNote">含 30 天试用 · 价格以购买页为准</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="guide">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="guideKicker">三步上手</span>
+          <h2 data-i18n="guideTitle">安装、授权，然后开始排布</h2>
+        </div>
+        <div class="step-grid" id="step-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq">
+      <div class="container faq-layout">
+        <div class="section-head section-head-left">
+          <span class="section-kicker" data-i18n="faqKicker">常见问题</span>
+          <h2 data-i18n="faqTitle">你可能想知道</h2>
+          <p data-i18n="faqSub">还有其他问题？欢迎通过购买页的联系方式反馈。</p>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <section class="download" id="download">
+      <div class="download-glow" aria-hidden="true"></div>
+      <div class="container download-inner">
+        <h2 data-i18n="downloadTitle">现在就把窗口摆整齐</h2>
+        <p data-i18n="downloadSub">下载免费版开始使用，或购买 Pro 解锁完整授权。</p>
+        <div class="download-actions">
+          <a class="btn btn-white btn-lg" id="hero-download" href="#editions"><span data-i18n="downloadFree">获取免费版</span></a>
+          <a class="btn btn-ghost-light btn-lg" id="download-pro" href="https://www.zhengban.app/apps/aligno/" target="_blank" rel="noopener"><span data-i18n="downloadPro">购买 Aligno Pro</span></a>
+        </div>
+        <p class="download-note" data-i18n="downloadNote">需要 macOS 12 或更新版本 · 支持 Apple 芯片与 Intel</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark"><img src="assets/aligno-icon.svg" alt=""></span>
+        <div>
+          <strong>Aligno</strong>
+          <p data-i18n="footerTagline">轻量的 macOS 窗口管理工具</p>
+        </div>
+      </div>
+      <nav class="footer-links" aria-label="页脚导航">
+        <a href="#features" data-i18n="navFeatures">功能</a>
+        <a href="#editions" data-i18n="navEditions">版本</a>
+        <a href="#faq" data-i18n="navFAQ">常见问题</a>
+        <a href="https://www.zhengban.app/my-licenses/" target="_blank" rel="noopener" data-i18n="footerRecover">找回授权</a>
+      </nav>
+      <p class="footer-copy" data-i18n="footerRights">© 2026 Aligno Team. 保留所有权利。</p>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
