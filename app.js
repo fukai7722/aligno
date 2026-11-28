@@ -140,20 +140,15 @@
     const recover = document.querySelector('.footer-links a[href*="my-licenses"]');
     if (recover) recover.href = SITE_CONFIG.RECOVER_URL;
 
+    document.getElementById("trial-download").href = SITE_CONFIG.TRIAL_DOWNLOAD_URL;
+
     const freeHref = SITE_CONFIG.FREE_DOWNLOAD_URL;
     const freeCta = document.getElementById("free-cta");
-    const downloadFree = document.getElementById("hero-download");
     if (freeHref) {
       freeCta.href = freeHref;
       freeCta.removeAttribute("disabled");
-      downloadFree.href = freeHref;
-      downloadFree.removeAttribute("disabled");
-      downloadFree.querySelector("span").textContent = t("downloadFree");
     } else {
       freeCta.href = "#download";
-      downloadFree.href = "#editions";
-      downloadFree.setAttribute("disabled", "true");
-      downloadFree.querySelector("span").textContent = t("downloadSoon");
     }
 
     document.getElementById("lang-switch").value = current;

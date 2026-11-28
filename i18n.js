@@ -3,6 +3,7 @@
    Leaving it empty shows a "coming soon" state instead of a broken link. */
 const SITE_CONFIG = {
   FREE_DOWNLOAD_URL: "",
+  TRIAL_DOWNLOAD_URL: "https://fukai7722.github.io/aligno/downloads/Aligno-Pro-0.2.0.dmg",
   PRO_URL_EN: "https://www.zhengban.app/apps/aligno/",
   PRO_URL_ZH: "https://www.zhengban.app/zh/apps/aligno-zh/",
   RECOVER_URL: "https://www.zhengban.app/my-licenses/"
@@ -61,7 +62,7 @@ const LANGS = {
       { q: "Which systems and languages are supported?", a: "macOS 12 or later on Intel and Apple silicon. The interface comes in English, Simplified Chinese, German, French, Spanish, Japanese and Russian, and can also follow your system language." }
     ],
     downloadTitle: "Put your windows in order", downloadSub: "Start with the free build, or buy Pro for the full licensed experience.",
-    downloadFree: "Get the free version", downloadSoon: "Free download coming soon", downloadPro: "Buy Aligno Pro",
+    downloadFree: "Get the free version", downloadSoon: "Free download coming soon", downloadTrial: "Download 30-day trial", downloadPro: "Buy Aligno Pro",
     downloadNote: "Requires macOS 12 or later · Apple silicon and Intel supported",
     footerTagline: "Lightweight window management for macOS", footerRecover: "Recover a license",
     footerRights: "© 2026 Aligno Team. All rights reserved.",
@@ -121,7 +122,7 @@ const LANGS = {
       { q: "支持哪些系统和语言？", a: "支持 macOS 12 及更新版本，Intel 与 Apple 芯片通用。界面提供英、简中、德、法、西、日、俄 7 种语言，也可跟随系统语言。" }
     ],
     downloadTitle: "现在就把窗口摆整齐", downloadSub: "下载免费版开始使用，或购买 Pro 解锁完整授权。",
-    downloadFree: "获取免费版", downloadSoon: "免费版下载即将开放", downloadPro: "购买 Aligno Pro",
+    downloadFree: "获取免费版", downloadSoon: "免费版下载即将开放", downloadTrial: "下载 30 天试用版", downloadPro: "购买 Aligno Pro",
     downloadNote: "需要 macOS 12 或更新版本 · 支持 Apple 芯片与 Intel",
     footerTagline: "轻量的 macOS 窗口管理工具", footerRecover: "找回授权",
     footerRights: "© 2026 Aligno Team. 保留所有权利。",
@@ -181,7 +182,7 @@ const LANGS = {
       { q: "Welche Systeme und Sprachen werden unterstützt?", a: "macOS 12 oder neuer auf Intel und Apple Silicon. Die Oberfläche gibt es auf Englisch, vereinfachtem Chinesisch, Deutsch, Französisch, Spanisch, Japanisch und Russisch – oder folgt der Systemsprache." }
     ],
     downloadTitle: "Fenster endlich sortiert", downloadSub: "Mit der kostenlosen Version starten oder Pro mit voller Lizenz nutzen.",
-    downloadFree: "Kostenlose Version holen", downloadSoon: "Kostenloser Download folgt in Kürze", downloadPro: "Aligno Pro kaufen",
+    downloadFree: "Kostenlose Version holen", downloadSoon: "Kostenloser Download folgt in Kürze", downloadTrial: "30-Tage-Test herunterladen", downloadPro: "Aligno Pro kaufen",
     downloadNote: "Erfordert macOS 12 oder neuer · Apple Silicon und Intel",
     footerTagline: "Schlanke Fensterverwaltung für macOS", footerRecover: "Lizenz wiederherstellen",
     footerRights: "© 2026 Aligno Team. Alle Rechte vorbehalten.",
@@ -241,7 +242,7 @@ const LANGS = {
       { q: "Quels systèmes et langues sont pris en charge ?", a: "macOS 12 ou plus récent sur Intel et Apple Silicon. L'interface existe en anglais, chinois simplifié, allemand, français, espagnol, japonais et russe, et peut suivre la langue du système." }
     ],
     downloadTitle: "Remettez vos fenêtres en ordre", downloadSub: "Commencez avec la version gratuite, ou achetez Pro pour la licence complète.",
-    downloadFree: "Obtenir la version gratuite", downloadSoon: "Téléchargement gratuit bientôt disponible", downloadPro: "Acheter Aligno Pro",
+    downloadFree: "Obtenir la version gratuite", downloadSoon: "Téléchargement gratuit bientôt disponible", downloadTrial: "Télécharger l'essai de 30 jours", downloadPro: "Acheter Aligno Pro",
     downloadNote: "Nécessite macOS 12 ou plus récent · Apple Silicon et Intel pris en charge",
     footerTagline: "Gestion de fenêtres légère pour macOS", footerRecover: "Retrouver une licence",
     footerRights: "© 2026 Aligno Team. Tous droits réservés.",
@@ -301,7 +302,7 @@ const LANGS = {
       { q: "¿Qué sistemas e idiomas se admiten?", a: "macOS 12 o posterior en Intel y Apple Silicon. La interfaz está en inglés, chino simplificado, alemán, francés, español, japonés y ruso, y también puede seguir el idioma del sistema." }
     ],
     downloadTitle: "Pon tus ventanas en orden", downloadSub: "Empieza con la versión gratuita o compra Pro para disfrutar de la licencia completa.",
-    downloadFree: "Conseguir la versión gratuita", downloadSoon: "Descarga gratuita próximamente", downloadPro: "Comprar Aligno Pro",
+    downloadFree: "Conseguir la versión gratuita", downloadSoon: "Descarga gratuita próximamente", downloadTrial: "Descargar prueba de 30 días", downloadPro: "Comprar Aligno Pro",
     downloadNote: "Requiere macOS 12 o posterior · Compatible con Apple Silicon e Intel",
     footerTagline: "Gestor de ventanas ligero para macOS", footerRecover: "Recuperar una licencia",
     footerRights: "© 2026 Aligno Team. Todos los derechos reservados.",
@@ -361,7 +362,7 @@ const LANGS = {
       { q: "対応 OS と言語は？", a: "Intel と Apple シリコンで macOS 12 以降に対応。英語・簡体字中国語・ドイツ語・フランス語・スペイン語・日本語・ロシア語の 7 言語を搭載し、システム言語にも追随できます。" }
     ],
     downloadTitle: "ウィンドウを整えよう", downloadSub: "無料版で始めるか、Pro で完全なライセンスを入手。",
-    downloadFree: "無料版を入手", downloadSoon: "無料ダウンロードは近日公開", downloadPro: "Aligno Pro を購入",
+    downloadFree: "無料版を入手", downloadSoon: "無料ダウンロードは近日公開", downloadTrial: "30 日間トライアルをダウンロード", downloadPro: "Aligno Pro を購入",
     downloadNote: "macOS 12 以降が必要 · Apple シリコンと Intel に対応",
     footerTagline: "macOS 用の軽量ウィンドウマネージャー", footerRecover: "ライセンスを探す",
     footerRights: "© 2026 Aligno Team. All rights reserved.",
@@ -421,7 +422,7 @@ const LANGS = {
       { q: "Какие системы и языки поддерживаются?", a: "macOS 12 и новее на Intel и Apple Silicon. Интерфейс доступен на английском, упрощённом китайском, немецком, французском, испанском, японском и русском, а также может следовать языку системы." }
     ],
     downloadTitle: "Наведите порядок в окнах", downloadSub: "Начните с бесплатной версии или купите Pro для полной лицензии.",
-    downloadFree: "Скачать бесплатную версию", downloadSoon: "Бесплатная загрузка скоро появится", downloadPro: "Купить Aligno Pro",
+    downloadFree: "Скачать бесплатную версию", downloadSoon: "Бесплатная загрузка скоро появится", downloadTrial: "Скачать пробную версию на 30 дней", downloadPro: "Купить Aligno Pro",
     downloadNote: "Требуется macOS 12 или новее · Apple Silicon и Intel",
     footerTagline: "Лёгкий менеджер окон для macOS", footerRecover: "Восстановить лицензию",
     footerRights: "© 2026 Aligno Team. Все права защищены.",
